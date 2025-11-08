@@ -8,7 +8,7 @@ class LandingActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
 
-        // This line connects your Kotlin class to your new XML layout file
+        // This line connects this Kotlin class to the activity_landing.xml layout file
         setContentView(R.layout.activity_landing)
     }
 }
